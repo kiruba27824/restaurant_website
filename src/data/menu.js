@@ -1,0 +1,47 @@
+const photo = (id) => `https://images.unsplash.com/${id}?auto=format&fit=crop&w=900&q=85`
+
+export const menuItems = [
+  // North Indian
+  {id:1,name:'Paneer Butter Masala',category:'North Indian',type:'Veg',price:249,description:'Soft paneer cubes simmered in a rich tomato, butter and cashew gravy.',image:photo('photo-1631452180519-c014fe946bc7')},
+  {id:2,name:'Dal Makhani',category:'North Indian',type:'Veg',price:219,description:'Slow-cooked black lentils finished with butter and cream.',image:photo('photo-1546833999-b9f581a1996d')},
+  {id:3,name:'Chole Bhature',category:'North Indian',type:'Veg',price:189,description:'Spiced chickpea curry served with fluffy, deep-fried bhature.',image:photo('photo-1626132647523-66f5bf380027')},
+  {id:4,name:'Palak Paneer',category:'North Indian',type:'Veg',price:229,description:'Fresh paneer in a creamy spinach gravy with aromatic spices.',image:photo('photo-1603894584373-5ac82b2ae398')},
+  {id:5,name:'Shahi Paneer',category:'North Indian',type:'Veg',price:259,description:'Paneer in a royal cashew, cream and mild spice sauce.',image:photo('photo-1631452180519-c014fe946bc7')},
+  {id:6,name:'Kadai Paneer',category:'North Indian',type:'Veg',price:239,description:'Paneer tossed with bell peppers and freshly ground kadai masala.',image:photo('photo-1603894584373-5ac82b2ae398')},
+  {id:7,name:'Aloo Gobi',category:'North Indian',type:'Veg',price:179,description:'Potatoes and cauliflower cooked with ginger and homestyle spices.',image:photo('photo-1547592180-85f173990554')},
+  {id:8,name:'Veg Kolhapuri',category:'North Indian',type:'Veg',price:209,description:'Mixed vegetables in a bold, flavourful Maharashtrian-style gravy.',image:photo('photo-1547592180-85f173990554')},
+  {id:9,name:'Butter Chicken',category:'North Indian',type:'Non-Veg',price:299,description:'Tandoori chicken pieces in a silky tomato-butter makhani sauce.',image:photo('photo-1603894584373-5ac82b2ae398')},
+  {id:10,name:'Chicken Tikka Masala',category:'North Indian',type:'Non-Veg',price:319,description:'Chargrilled chicken tikka in a spiced onion and tomato gravy.',image:photo('photo-1565557623262-b51c2513a641')},
+  {id:11,name:'Chicken Korma',category:'North Indian',type:'Non-Veg',price:289,description:'Tender chicken in a delicate yoghurt, nut and aromatic spice gravy.',image:photo('photo-1603894584373-5ac82b2ae398')},
+  {id:12,name:'Mutton Rogan Josh',category:'North Indian',type:'Non-Veg',price:369,description:'Kashmiri-style slow-braised mutton in a fragrant red curry.',image:photo('photo-1545247181-516773cae754')},
+  {id:13,name:'Chicken Seekh Kebab',category:'North Indian',type:'Non-Veg',price:279,description:'Juicy minced chicken kebabs grilled with herbs and spices.',image:photo('photo-1599487488170-d11ec9c172f0')},
+  {id:14,name:'Tandoori Chicken',category:'North Indian',type:'Non-Veg',price:349,description:'Classic yoghurt-marinated chicken roasted in a hot tandoor.',image:photo('photo-1599487488170-d11ec9c172f0')},
+  {id:15,name:'Garlic Naan',category:'North Indian',type:'Veg',price:69,description:'Soft tandoor-baked naan brushed with butter and fresh garlic.',image:photo('photo-1601050690597-df0568f70950')},
+  {id:16,name:'Butter Roti',category:'North Indian',type:'Veg',price:39,description:'Whole-wheat tandoor roti finished with a touch of butter.',image:photo('photo-1601050690597-df0568f70950')},
+  {id:17,name:'Jeera Rice',category:'North Indian',type:'Veg',price:149,description:'Fluffy basmati rice tempered with cumin and ghee.',image:photo('photo-1512058564366-18510be2db19')},
+  {id:18,name:'Veg Pulao',category:'North Indian',type:'Veg',price:179,description:'Fragrant basmati rice cooked with garden vegetables and whole spices.',image:photo('photo-1512058564366-18510be2db19')},
+  {id:19,name:'Chicken Biryani',category:'North Indian',type:'Non-Veg',price:279,description:'Layered basmati rice and masala chicken, slow-cooked dum style.',image:photo('photo-1563379091339-03246963d96c')},
+  {id:20,name:'Gulab Jamun',category:'North Indian',type:'Veg',price:89,description:'Warm, soft milk-solid dumplings soaked in cardamom sugar syrup.',image:photo('photo-1666190092159-4f4b1d4f4f8d')},
+
+  // South Indian
+  {id:21,name:'Idli Sambar',category:'South Indian',type:'Veg',price:79,description:'Steamed soft idlis served with lentil sambar and coconut chutney.',image:photo('photo-1589301760014-d929f3979dbc')},
+  {id:22,name:'Masala Dosa',category:'South Indian',type:'Veg',price:119,description:'Golden crisp dosa filled with spiced potato masala.',image:photo('photo-1668236543090-82eba5ee5976')},
+  {id:23,name:'Ghee Roast Dosa',category:'South Indian',type:'Veg',price:139,description:'Paper-thin dosa roasted generously with aromatic ghee.',image:photo('photo-1630383249896-424e482df921')},
+  {id:24,name:'Plain Dosa',category:'South Indian',type:'Veg',price:99,description:'Classic fermented rice and lentil crepe, crisp at the edges.',image:photo('photo-1668236543090-82eba5ee5976')},
+  {id:25,name:'Pongal',category:'South Indian',type:'Veg',price:99,description:'Comforting rice and moong dal pongal with pepper, cumin and ghee.',image:photo('photo-1589301760014-d929f3979dbc')},
+  {id:26,name:'Medu Vada',category:'South Indian',type:'Veg',price:69,description:'Crisp golden lentil doughnuts with a soft centre.',image:photo('photo-1601050690597-df0568f70950')},
+  {id:27,name:'Uttapam',category:'South Indian',type:'Veg',price:119,description:'Thick, fluffy dosa topped with onion, tomato and green chilli.',image:photo('photo-1630383249896-424e482df921')},
+  {id:28,name:'South Indian Meals',category:'South Indian',type:'Veg',price:179,description:'A traditional banana-leaf style meal with rice, sambar, rasam, poriyal and curd.',image:photo('photo-1547592180-85f173990554')},
+  {id:29,name:'Curd Rice',category:'South Indian',type:'Veg',price:99,description:'Cooling rice blended with creamy curd and a mustard seed tempering.',image:photo('photo-1512058564366-18510be2db19')},
+  {id:30,name:'Lemon Rice',category:'South Indian',type:'Veg',price:109,description:'Tangy rice with lemon, curry leaves, peanuts and turmeric.',image:photo('photo-1512058564366-18510be2db19')},
+  {id:31,name:'Tomato Rice',category:'South Indian',type:'Veg',price:109,description:'Rice tossed with ripe tomato masala and South Indian spices.',image:photo('photo-1512058564366-18510be2db19')},
+  {id:32,name:'Chicken Chettinad',category:'South Indian',type:'Non-Veg',price:299,description:'Aromatic chicken curry with roasted pepper, fennel and Chettinad spices.',image:photo('photo-1603894584373-5ac82b2ae398')},
+  {id:33,name:'Kerala Fish Curry',category:'South Indian',type:'Non-Veg',price:319,description:'Fish simmered in a tangy coconut and kokum-style coastal gravy.',image:photo('photo-1510130387422-82bed34b37e9')},
+  {id:34,name:'Andhra Chicken Curry',category:'South Indian',type:'Non-Veg',price:299,description:'Fiery Andhra-style chicken curry with chilli, curry leaves and spices.',image:photo('photo-1603894584373-5ac82b2ae398')},
+  {id:35,name:'Mutton Sukka',category:'South Indian',type:'Non-Veg',price:369,description:'Tender mutton roasted with coconut, curry leaves and freshly ground masala.',image:photo('photo-1545247181-516773cae754')},
+  {id:36,name:'Prawn Masala',category:'South Indian',type:'Non-Veg',price:349,description:'Juicy prawns cooked in a rich coastal onion and tomato masala.',image:photo('photo-1565680018434-b513d5e5fd47')},
+  {id:37,name:'Egg Kothu Parotta',category:'South Indian',type:'Non-Veg',price:169,description:'Flaky parotta chopped and tossed on the griddle with egg and salna.',image:photo('photo-1630383249896-424e482df921')},
+  {id:38,name:'Chicken 65',category:'South Indian',type:'Non-Veg',price:229,description:'Crispy bite-sized chicken with chilli, curry leaves and a hint of lime.',image:photo('photo-1603894584373-5ac82b2ae398')},
+  {id:39,name:'Filter Coffee',category:'South Indian',type:'Veg',price:49,description:'Strong South Indian filter coffee served hot with frothy milk.',image:photo('photo-1570968915860-54d5c301fa9f')},
+  {id:40,name:'Payasam',category:'South Indian',type:'Veg',price:89,description:'Traditional creamy dessert simmered with milk, vermicelli and nuts.',image:photo('photo-1488477181946-6428a0291777')}
+]

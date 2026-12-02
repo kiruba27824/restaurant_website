@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { font-family: 'DM Sans', sans-serif; color: #211a15; background: #fffaf2; font-synthesis: none; }
+html { scroll-behavior: smooth; }
+body { margin: 0; min-width: 320px; }
+button, input, textarea, select { font: inherit; }
+::selection { background: #f3c77f; color: #17120f; }
+.container-width { width: min(1180px, calc(100% - 40px)); margin-inline: auto; }
+.section-pad { padding-block: 84px; }
+.food-card { transition: transform .25s ease, box-shadow .25s ease; }
+.food-card:hover { transform: translateY(-5px); box-shadow: 0 18px 40px rgba(44, 29, 12, .12); }
+.food-image { transition: transform .5s ease; }
+.food-card:hover .food-image { transform: scale(1.06); }
+.hero-overlay { background: linear-gradient(90deg, rgba(18,13,9,.88) 0%, rgba(18,13,9,.62) 48%, rgba(18,13,9,.12) 100%); }
+@media (max-width: 640px) { .section-pad { padding-block: 60px; } .container-width { width: min(100% - 28px, 1180px); } }
